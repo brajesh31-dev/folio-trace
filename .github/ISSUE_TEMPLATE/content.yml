@@ -1,0 +1,10 @@
+name: Fictional content suggestion
+description: Improve the invented case language or model explanation.
+body:
+  - type: textarea
+    id: concern
+    attributes:
+      label: Record, concern and proposed correction
+      description: No actual archival metadata or borrowed materials.
+    validations:
+      required: true
