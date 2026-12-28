@@ -1,0 +1,3 @@
+# Support
+
+When reporting a reproducible logic issue, specify the fictional dossier, which source checkboxes are off, the draft label, expected dependency groups and actual result. For a layout issue give browser version, viewport width and motion preference. Do not include real objects, private records, identifiable persons, or any unpublished source. Check the [model](docs/MODEL.md) for the definition of support and [testing guide](docs/TESTING.md) for load failure and filter troubleshooting. Submit security concerns only via appropriate private channels as explained in [security](SECURITY.md). This source preview is not a professional museum or rights advisory service.
