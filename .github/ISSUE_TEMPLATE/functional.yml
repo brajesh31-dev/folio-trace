@@ -1,0 +1,16 @@
+name: Functional defect
+description: Reproduce a fictional evidence desk issue.
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Dossier, source toggles and reproduction
+      description: Only fictional case information. No private records.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed evidence groups
+    validations:
+      required: true
