@@ -1,0 +1,36 @@
+[
+{"id":"harbour","title":"A harbour in paper","subtitle":"Fictional photographic exhibition 01","nodes":[
+{"id":"print","kind":"source","title":"Contact print","text":"An invented monochrome print depicts a pier, shed and three unidentified vessels."},
+{"id":"envelope","kind":"source","title":"Envelope annotation","text":"A fictional storage envelope says 'East landing'; no exact date is given."},
+{"id":"ledger","kind":"source","title":"Archive log","text":"The invented log records a print from the east landing, with a matching reference code."},
+{"id":"map","kind":"source","title":"Sketch map","text":"An invented map identifies the shed and pier as adjacent features of an east landing."},
+{"id":"review","kind":"note","title":"Feature comparison","text":"The sketch and print show compatible harbor features in this toy record.","groups":[["print","map"]]},
+{"id":"location","kind":"note","title":"Location cross-reference","text":"The envelope and log link the fictional print reference; the feature comparison offers a separate route.","groups":[["envelope","ledger"],["review"]]},
+{"id":"caption","kind":"label","title":"East landing view","text":"Draft label: a view associated with the fictional east landing. This is not authentication.","groups":[["print","location"]]},
+{"id":"context","kind":"label","title":"Storage trail","text":"Draft label: envelope and log associate a reference with this print.","groups":[["print","envelope","ledger"]]},
+{"id":"motif","kind":"label","title":"Pier and shed","text":"Draft label: the toy print and sketch portray compatible built features.","groups":[["review"]]}
+]},
+{"id":"workroom","title":"Thread & tools","subtitle":"Fictional photographic exhibition 02","nodes":[
+{"id":"photo","kind":"source","title":"Workshop photograph","text":"An invented photographic plate depicts a bench, bobbins and labeled drawers."},
+{"id":"inventory","kind":"source","title":"Prop inventory","text":"A fictional inventory lists bobbins and a drawer set with a matching code."},
+{"id":"note","kind":"source","title":"Exhibition note","text":"An invented note mentions a teaching display rather than a commercial workshop."},
+{"id":"diagram","kind":"source","title":"Drawer diagram","text":"An invented diagram depicts the drawer arrangement and code."},
+{"id":"tools","kind":"note","title":"Object comparison","text":"The fictional photo and inventory together allow the bobbins to be associated with the display.","groups":[["photo","inventory"]]},
+{"id":"arrangement","kind":"note","title":"Arrangement comparison","text":"The layout links the photo and diagram; alternatively the object comparison and note give context.","groups":[["photo","diagram"],["tools","note"]]},
+{"id":"caption","kind":"label","title":"Teaching tools display","text":"Draft label: an invented teaching context linked to the photographic plate.","groups":[["note","tools"]]},
+{"id":"drawer","kind":"label","title":"Drawer arrangement","text":"Draft label: a supported layout comparison in the toy archive.","groups":[["arrangement"]]},
+{"id":"objects","kind":"label","title":"Bobbins and inventory","text":"Draft label: the two invented sources identify associated objects.","groups":[["tools"]]}
+]},
+{"id":"garden","title":"A winter garden","subtitle":"Fictional photographic exhibition 03","nodes":[
+{"id":"glass","kind":"source","title":"Glasshouse print","text":"An invented print depicts a glass roof, two benches and an unmarked pathway."},
+{"id":"plan","kind":"source","title":"Garden plan","text":"A fictional plan shows two benches and an intersecting path."},
+{"id":"ticket","kind":"source","title":"Display ticket","text":"A toy ticket associates a print code with a winter garden display."},
+{"id":"register","kind":"source","title":"Display register","text":"An invented register connects the display ticket code to a print code."},
+{"id":"layout","kind":"note","title":"Layout comparison","text":"The two visual records show compatible geometry in this fictional example.","groups":[["glass","plan"]]},
+{"id":"trail","kind":"note","title":"Exhibition trail","text":"The ticket and register connect toy display records.","groups":[["ticket","register"]]},
+{"id":"association","kind":"note","title":"Print association","text":"The print must be present along with either the layout comparison or exhibition trail.","groups":[["glass","layout"],["glass","trail"]]},
+{"id":"caption","kind":"label","title":"Winter garden display","text":"Draft label: this toy print is associated with an invented winter garden record.","groups":[["association"]]},
+{"id":"geometry","kind":"label","title":"Path and benches","text":"Draft label: a comparison of the invented plan and print.","groups":[["layout"]]},
+{"id":"paper","kind":"label","title":"Paper trail","text":"Draft label: the invented ticket and register connect display records.","groups":[["trail"]]}
+]}
+]
