@@ -1,0 +1,5 @@
+# Contribution process
+
+This is a source preview; obtain appropriate contributor terms before submitting changes. Preserve wholly invented, low-risk examples and transparent dependency logic. Do not add real museum metadata, collection photos, sensitive cultural resources, participant code, external services, personal identifiers, provenance or authenticity claims. If proposing another scenario, document each synthetic source, note, label and intended group formula, and supply an independent expected answer table. Check all source availability combinations where feasible.
+
+For a behavior change, write an assertion that identifies the error, implement the fix, rerun the model suite and reproduce the interaction through the actual browser entry point. Preserve keyboard focus, meaningful support text, explicit group members and responsive behavior. Add relevant documentation and record what is not verified rather than weakening a gate. No licensing or release changes may be inferred from a patch.
